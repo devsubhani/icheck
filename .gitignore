@@ -1,3 +1,5 @@
 old/
 *.html
 .editorconfig
+config.bat
+node_modules
